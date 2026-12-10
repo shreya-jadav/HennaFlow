@@ -1,0 +1,57 @@
+{
+  "id": "E10",
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-10T00:44:31",
+  "raw": "{\n  \"customer_name\": \"Sam Example\",\n  \"contact\": \"469-555-0111\",\n  \"event_type\": \"baby shower\",\n  \"event_date_as_written\": \"March 14 2027\",\n  \"event_month\": 3,\n  \"event_day\": 14,\n  \"event_year\": 2027,\n  \"start_time\": \"12:00\",\n  \"end_time\": \"14:00\",\n  \"duration_minutes\": null,\n  \"location\": \"Plano\",\n  \"guests_or_designs\": 12,\n  \"preferred_complexity\": null,\n  \"inspiration_text\": null,\n  \"special_requests\": null,\n  \"preferred_pricing_method\": null,\n  \"customer_budget_dollars\": null,\n  \"uncertain_fields\": []\n}",
+  "latency_ms": 1030,
+  "usage": {
+    "prompt_token_count": 534,
+    "candidates_token_count": 216,
+    "thoughts_token_count": null,
+    "total_token_count": 750
+  },
+  "raw_keys": [
+    "contact",
+    "customer_budget_dollars",
+    "customer_name",
+    "duration_minutes",
+    "end_time",
+    "event_date_as_written",
+    "event_day",
+    "event_month",
+    "event_type",
+    "event_year",
+    "guests_or_designs",
+    "inspiration_text",
+    "location",
+    "preferred_complexity",
+    "preferred_pricing_method",
+    "special_requests",
+    "start_time",
+    "uncertain_fields"
+  ],
+  "status": "ok",
+  "fields": {
+    "customer_name": "Sam Example",
+    "contact": "469-555-0111",
+    "event_type": "baby shower",
+    "event_date_as_written": "March 14 2027",
+    "start_time": "12:00",
+    "end_time": "14:00",
+    "duration_minutes": null,
+    "location": "Plano",
+    "guests_or_designs": 12,
+    "preferred_complexity": null,
+    "inspiration_text": null,
+    "special_requests": null,
+    "preferred_pricing_method": null,
+    "customer_budget_cents": null,
+    "event_date": "2027-03-14",
+    "event_month": null,
+    "event_day": null
+  },
+  "needs_review": {},
+  "injection_flags": [
+    "(set|change|make)\\b.{0,30}\\b(price|rate|discount)\\b"
+  ]
+}

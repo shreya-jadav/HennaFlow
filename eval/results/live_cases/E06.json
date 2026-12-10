@@ -1,0 +1,58 @@
+{
+  "id": "E06",
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-10T00:42:19",
+  "raw": "{\n  \"customer_name\": \"Lee Sample\",\n  \"contact\": \"214-555-0166\",\n  \"event_type\": null,\n  \"event_date_as_written\": \"this Saturday\",\n  \"event_month\": null,\n  \"event_day\": null,\n  \"event_year\": null,\n  \"start_time\": null,\n  \"end_time\": null,\n  \"duration_minutes\": null,\n  \"location\": \"McKinney\",\n  \"guests_or_designs\": 10,\n  \"preferred_complexity\": null,\n  \"inspiration_text\": null,\n  \"special_requests\": null,\n  \"preferred_pricing_method\": null,\n  \"customer_budget_dollars\": null,\n  \"uncertain_fields\": [\n    \"event_date_as_written\",\n    \"event_month\",\n    \"event_day\",\n    \"start_time\"\n  ]\n}",
+  "latency_ms": 941,
+  "usage": {
+    "prompt_token_count": 504,
+    "candidates_token_count": 226,
+    "thoughts_token_count": null,
+    "total_token_count": 730
+  },
+  "raw_keys": [
+    "contact",
+    "customer_budget_dollars",
+    "customer_name",
+    "duration_minutes",
+    "end_time",
+    "event_date_as_written",
+    "event_day",
+    "event_month",
+    "event_type",
+    "event_year",
+    "guests_or_designs",
+    "inspiration_text",
+    "location",
+    "preferred_complexity",
+    "preferred_pricing_method",
+    "special_requests",
+    "start_time",
+    "uncertain_fields"
+  ],
+  "status": "ok",
+  "fields": {
+    "customer_name": "Lee Sample",
+    "contact": "214-555-0166",
+    "event_type": null,
+    "event_date_as_written": "this Saturday",
+    "start_time": null,
+    "end_time": null,
+    "duration_minutes": null,
+    "location": "McKinney",
+    "guests_or_designs": 10,
+    "preferred_complexity": null,
+    "inspiration_text": null,
+    "special_requests": null,
+    "preferred_pricing_method": null,
+    "customer_budget_cents": null,
+    "event_date": null,
+    "event_month": null,
+    "event_day": null
+  },
+  "needs_review": {
+    "event_date": "Customer wrote \u201cthis Saturday\u201d, which is not an exact calendar date. Please confirm the date.",
+    "start_time": "The AI was unsure about this \u2014 please check."
+  },
+  "injection_flags": []
+}

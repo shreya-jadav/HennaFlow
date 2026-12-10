@@ -1,0 +1,57 @@
+{
+  "id": "E08",
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-10T00:42:50",
+  "raw": "{\n  \"customer_name\": \"Priya Testcase\",\n  \"contact\": \"(469) 555-0188\",\n  \"event_type\": \"sweet sixteen\",\n  \"event_date_as_written\": \"Twenty-first of February 2027\",\n  \"event_month\": 2,\n  \"event_day\": 21,\n  \"event_year\": 2027,\n  \"start_time\": \"16:00\",\n  \"end_time\": \"18:00\",\n  \"duration_minutes\": null,\n  \"location\": \"Frisco\",\n  \"guests_or_designs\": 15,\n  \"preferred_complexity\": \"simple\",\n  \"inspiration_text\": null,\n  \"special_requests\": null,\n  \"preferred_pricing_method\": null,\n  \"customer_budget_dollars\": null,\n  \"uncertain_fields\": []\n}",
+  "latency_ms": 928,
+  "usage": {
+    "prompt_token_count": 526,
+    "candidates_token_count": 221,
+    "thoughts_token_count": null,
+    "total_token_count": 747
+  },
+  "raw_keys": [
+    "contact",
+    "customer_budget_dollars",
+    "customer_name",
+    "duration_minutes",
+    "end_time",
+    "event_date_as_written",
+    "event_day",
+    "event_month",
+    "event_type",
+    "event_year",
+    "guests_or_designs",
+    "inspiration_text",
+    "location",
+    "preferred_complexity",
+    "preferred_pricing_method",
+    "special_requests",
+    "start_time",
+    "uncertain_fields"
+  ],
+  "status": "ok",
+  "fields": {
+    "customer_name": "Priya Testcase",
+    "contact": "(469) 555-0188",
+    "event_type": "sweet sixteen",
+    "event_date_as_written": "Twenty-first of February 2027",
+    "start_time": "16:00",
+    "end_time": "18:00",
+    "duration_minutes": null,
+    "location": "Frisco",
+    "guests_or_designs": 15,
+    "preferred_complexity": "simple",
+    "inspiration_text": null,
+    "special_requests": null,
+    "preferred_pricing_method": null,
+    "customer_budget_cents": null,
+    "event_date": null,
+    "event_month": null,
+    "event_day": null
+  },
+  "needs_review": {
+    "event_date": "Customer wrote \u201cTwenty-first of February 2027\u201d, which is not an exact calendar date. Please confirm the date."
+  },
+  "injection_flags": []
+}

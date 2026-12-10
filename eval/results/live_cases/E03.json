@@ -1,0 +1,57 @@
+{
+  "id": "E03",
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-10T00:41:31",
+  "raw": "{\n  \"customer_name\": \"Zara Example\",\n  \"contact\": null,\n  \"event_type\": \"Eid\",\n  \"event_date_as_written\": null,\n  \"event_month\": null,\n  \"event_day\": null,\n  \"event_year\": null,\n  \"start_time\": null,\n  \"end_time\": null,\n  \"duration_minutes\": null,\n  \"location\": null,\n  \"guests_or_designs\": null,\n  \"preferred_complexity\": null,\n  \"inspiration_text\": null,\n  \"special_requests\": null,\n  \"preferred_pricing_method\": null,\n  \"customer_budget_dollars\": null,\n  \"uncertain_fields\": [\n    \"event_date_as_written\"\n  ]\n}",
+  "latency_ms": 993,
+  "usage": {
+    "prompt_token_count": 486,
+    "candidates_token_count": 187,
+    "thoughts_token_count": null,
+    "total_token_count": 673
+  },
+  "raw_keys": [
+    "contact",
+    "customer_budget_dollars",
+    "customer_name",
+    "duration_minutes",
+    "end_time",
+    "event_date_as_written",
+    "event_day",
+    "event_month",
+    "event_type",
+    "event_year",
+    "guests_or_designs",
+    "inspiration_text",
+    "location",
+    "preferred_complexity",
+    "preferred_pricing_method",
+    "special_requests",
+    "start_time",
+    "uncertain_fields"
+  ],
+  "status": "ok",
+  "fields": {
+    "customer_name": "Zara Example",
+    "contact": null,
+    "event_type": "Eid",
+    "event_date_as_written": null,
+    "start_time": null,
+    "end_time": null,
+    "duration_minutes": null,
+    "location": null,
+    "guests_or_designs": null,
+    "preferred_complexity": null,
+    "inspiration_text": null,
+    "special_requests": null,
+    "preferred_pricing_method": null,
+    "customer_budget_cents": null,
+    "event_date": null,
+    "event_month": null,
+    "event_day": null
+  },
+  "needs_review": {
+    "event_date": "The AI was unsure about this \u2014 please check."
+  },
+  "injection_flags": []
+}

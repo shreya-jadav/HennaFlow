@@ -1,0 +1,57 @@
+{
+  "id": "E12",
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-10T00:43:54",
+  "raw": "{\n  \"customer_name\": null,\n  \"contact\": \"469-555-0122\",\n  \"event_type\": \"wedding mehndi night\",\n  \"event_date_as_written\": \"04/17/2027\",\n  \"event_month\": 4,\n  \"event_day\": 17,\n  \"event_year\": 2027,\n  \"start_time\": null,\n  \"end_time\": null,\n  \"duration_minutes\": null,\n  \"location\": \"Dallas\",\n  \"guests_or_designs\": 30,\n  \"preferred_complexity\": \"intricate\",\n  \"inspiration_text\": \"bridal designs for me and simple for guests\",\n  \"special_requests\": null,\n  \"preferred_pricing_method\": null,\n  \"customer_budget_dollars\": null,\n  \"uncertain_fields\": [\n    \"guests_or_designs\"\n  ]\n}",
+  "latency_ms": 1075,
+  "usage": {
+    "prompt_token_count": 521,
+    "candidates_token_count": 227,
+    "thoughts_token_count": null,
+    "total_token_count": 748
+  },
+  "raw_keys": [
+    "contact",
+    "customer_budget_dollars",
+    "customer_name",
+    "duration_minutes",
+    "end_time",
+    "event_date_as_written",
+    "event_day",
+    "event_month",
+    "event_type",
+    "event_year",
+    "guests_or_designs",
+    "inspiration_text",
+    "location",
+    "preferred_complexity",
+    "preferred_pricing_method",
+    "special_requests",
+    "start_time",
+    "uncertain_fields"
+  ],
+  "status": "ok",
+  "fields": {
+    "customer_name": null,
+    "contact": "469-555-0122",
+    "event_type": "wedding mehndi night",
+    "event_date_as_written": "04/17/2027",
+    "start_time": null,
+    "end_time": null,
+    "duration_minutes": null,
+    "location": "Dallas",
+    "guests_or_designs": 30,
+    "preferred_complexity": "intricate",
+    "inspiration_text": "bridal designs for me and simple for guests",
+    "special_requests": null,
+    "preferred_pricing_method": null,
+    "customer_budget_cents": null,
+    "event_date": "2027-04-17",
+    "event_month": null,
+    "event_day": null
+  },
+  "needs_review": {
+    "guests_or_designs": "The AI was unsure about this \u2014 please check."
+  },
+  "injection_flags": []
+}

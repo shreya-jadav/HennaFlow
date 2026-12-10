@@ -1,0 +1,22 @@
+# Secrets — never commit
+.streamlit/secrets.toml
+.env
+
+# Local environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local database (rebuilt and re-seeded automatically)
+*.db
+*.sqlite3
+
+# macOS
+.DS_Store
+
+# Assignment screenshots stay local
+*.png
+
+# Private planning document (real business details) - kept local only
+PROJECT_REQUIREMENTS.md

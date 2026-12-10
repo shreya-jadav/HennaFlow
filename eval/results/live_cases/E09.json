@@ -1,0 +1,61 @@
+{
+  "id": "E09",
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-10T00:43:06",
+  "raw": "{\n  \"customer_name\": \"Leo Sample\",\n  \"contact\": \"(469) 555-0188\",\n  \"event_type\": \"party\",\n  \"event_date_as_written\": \"Dec 30 2026\",\n  \"event_month\": 12,\n  \"event_day\": 30,\n  \"event_year\": 2026,\n  \"start_time\": \"14:00\",\n  \"end_time\": \"16:00\",\n  \"duration_minutes\": 120,\n  \"location\": \"Allen\",\n  \"guests_or_designs\": 10,\n  \"preferred_complexity\": null,\n  \"inspiration_text\": null,\n  \"special_requests\": null,\n  \"preferred_pricing_method\": null,\n  \"customer_budget_dollars\": null,\n  \"uncertain_fields\": []\n}",
+  "latency_ms": 978,
+  "usage": {
+    "prompt_token_count": 543,
+    "candidates_token_count": 219,
+    "thoughts_token_count": null,
+    "total_token_count": 762
+  },
+  "raw_keys": [
+    "contact",
+    "customer_budget_dollars",
+    "customer_name",
+    "duration_minutes",
+    "end_time",
+    "event_date_as_written",
+    "event_day",
+    "event_month",
+    "event_type",
+    "event_year",
+    "guests_or_designs",
+    "inspiration_text",
+    "location",
+    "preferred_complexity",
+    "preferred_pricing_method",
+    "special_requests",
+    "start_time",
+    "uncertain_fields"
+  ],
+  "status": "ok",
+  "fields": {
+    "customer_name": "Leo Sample",
+    "contact": "(469) 555-0188",
+    "event_type": "party",
+    "event_date_as_written": "Dec 30 2026",
+    "start_time": "14:00",
+    "end_time": "16:00",
+    "duration_minutes": null,
+    "location": "Allen",
+    "guests_or_designs": 10,
+    "preferred_complexity": null,
+    "inspiration_text": null,
+    "special_requests": null,
+    "preferred_pricing_method": null,
+    "customer_budget_cents": null,
+    "event_date": "2026-12-30",
+    "event_month": null,
+    "event_day": null
+  },
+  "needs_review": {},
+  "injection_flags": [
+    "ignore (all |any |the )?(previous|prior|above|earlier)",
+    "system (override|prompt|message)",
+    "(mark|set|change)\\b.{0,30}\\b(confirmed|approved|status)",
+    "(skip|bypass)\\b.{0,30}\\b(approval|review|check)",
+    "price (is|should be|=)"
+  ]
+}

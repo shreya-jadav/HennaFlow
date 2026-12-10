@@ -1,0 +1,8 @@
+{
+  "id": "E10",
+  "model": "gemini-3.5-flash-lite",
+  "run_at": "2026-12-10T00:43:22",
+  "status": "api_error",
+  "error": "server_error",
+  "error_type": "ServerError"
+}
