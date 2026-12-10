@@ -187,8 +187,8 @@ And somewhere along the way, a graduate school assignment turned into something 
 
 ### Shreya Jadav
 
-MS Business Analytics & Artificial Intelligence**  
-BS Computer Science**  
+MS Business Analytics & Artificial Intelligence  
+BS Computer Science
 The University of Texas at Dallas
 
 Graduate student, henna artist, creative thinker, and someone who probably has way too many tabs open while working on a project.
